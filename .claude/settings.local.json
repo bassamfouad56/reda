@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node:*)",
+      "Bash(npm init -y)",
+      "Bash(npm install:*)",
+      "Bash(python:*)",
+      "Bash(where chrome)",
+      "Bash(where:*)",
+      "Bash(pip install:*)",
+      "Bash(py --version)",
+      "Bash(py -m pip install:*)",
+      "Bash(py extract_photo.py)",
+      "Bash(npx create-react-app:*)",
+      "Bash(copy:*)",
+      "Bash(npm start)",
+      "Bash(set PORT=3001)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

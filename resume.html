@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reda Almorsy - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.4;
+            color: #333;
+            background: white;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 30px 40px;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #2c3e50;
+        }
+
+        .header-left {
+            flex: 1;
+        }
+
+        .header-left h1 {
+            font-size: 32px;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .header-left .title {
+            font-size: 16px;
+            color: #34495e;
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .contact-info {
+            font-size: 11px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .contact-info p {
+            margin-bottom: 3px;
+        }
+
+        .photo {
+            width: 110px;
+            height: 130px;
+            object-fit: cover;
+            border: 3px solid #2c3e50;
+            border-radius: 5px;
+        }
+
+        .section {
+            margin-bottom: 18px;
+        }
+
+        .section-title {
+            font-size: 16px;
+            color: #2c3e50;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            padding-bottom: 5px;
+            border-bottom: 2px solid #3498db;
+        }
+
+        .summary {
+            font-size: 11px;
+            line-height: 1.5;
+            text-align: justify;
+            color: #444;
+        }
+
+        .competencies {
+            font-size: 10px;
+            line-height: 1.5;
+        }
+
+        .competencies p {
+            margin-bottom: 6px;
+        }
+
+        .competencies strong {
+            color: #2c3e50;
+            display: inline-block;
+            min-width: 140px;
+        }
+
+        .job {
+            margin-bottom: 15px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 6px;
+        }
+
+        .company {
+            font-size: 13px;
+            font-weight: 700;
+            color: #2c3e50;
+        }
+
+        .job-title {
+            font-size: 12px;
+            font-weight: 600;
+            color: #34495e;
+            margin-bottom: 6px;
+        }
+
+        .duration {
+            font-size: 11px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .job ul {
+            margin-left: 18px;
+            font-size: 10px;
+            line-height: 1.5;
+        }
+
+        .job ul li {
+            margin-bottom: 4px;
+            color: #444;
+        }
+
+        .education-item, .language-item {
+            font-size: 11px;
+            margin-bottom: 6px;
+            color: #444;
+        }
+
+        .achievements ul {
+            margin-left: 18px;
+            font-size: 10px;
+            line-height: 1.5;
+        }
+
+        .achievements ul li {
+            margin-bottom: 4px;
+            color: #444;
+        }
+
+        .languages {
+            display: flex;
+            gap: 30px;
+            font-size: 11px;
+        }
+
+        .languages strong {
+            color: #2c3e50;
+        }
+
+        @media print {
+            body {
+                print-color-adjust: exact;
+                -webkit-print-color-adjust: exact;
+            }
+
+            .container {
+                padding: 20px 30px;
+            }
+        }
+
+        @page {
+            size: A4;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <div class="header-left">
+                <h1>REDA ALMORSY</h1>
+                <div class="title">Experienced Sales Associate with Exceptional Customer Service Skills</div>
+                <div class="contact-info">
+                    <p><strong>Location:</strong> Dubai, UAE | <strong>Mobile:</strong> +971 58 550 7899</p>
+                    <p><strong>Email:</strong> reda.ab98@hotmail.com | <strong>Nationality:</strong> Egyptian</p>
+                    <p><strong>Date of Birth:</strong> 16/08/1999</p>
+                </div>
+            </div>
+            <img src="photo.jpg" alt="Reda Almorsy" class="photo" onerror="this.style.display='none'">
+        </div>
+
+        <!-- Professional Summary -->
+        <div class="section">
+            <div class="section-title">Professional Summary</div>
+            <p class="summary">
+                Results-driven Retail Sales Professional with 5+ years of experience in luxury retail and customer service across Dubai, UAE. Top achiever consistently exceeding sales targets through exceptional customer relationship management and consultative selling. Proven expertise in high-end product consultation, inventory management, and team training. Bilingual communicator skilled in delivering personalized service in multicultural retail environments.
+            </p>
+        </div>
+
+        <!-- Core Competencies -->
+        <div class="section">
+            <div class="section-title">Core Competencies</div>
+            <div class="competencies">
+                <p><strong>Retail Operations:</strong> In-Store Operations | Inventory Control | Stock Replenishment | Visual Merchandising | POS Systems</p>
+                <p><strong>Sales Excellence:</strong> Consultative Selling | Upselling & Cross-Selling | Sales Target Achievement | Customer Retention</p>
+                <p><strong>Customer Service:</strong> Customer Satisfaction | Relationship Building | Active Listening | Problem-Solving</p>
+                <p><strong>Leadership:</strong> Team Coordination | Training & Development | New Hire Onboarding | Workshop Facilitation</p>
+                <p><strong>Technical Skills:</strong> Microsoft Office | CRM Software | Time Management | Multitasking | Cultural Awareness</p>
+            </div>
+        </div>
+
+        <!-- Professional Experience -->
+        <div class="section">
+            <div class="section-title">Professional Experience</div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="company">NESPRESSO, Dubai, UAE</div>
+                        <div class="job-title">Sales Associate</div>
+                    </div>
+                    <div class="duration">2023 – 2024</div>
+                </div>
+                <ul>
+                    <li>Top achiever consistently exceeding monthly sales targets by 20%+ through expert product knowledge and consultative selling</li>
+                    <li>Delivered exceptional customer service by providing personalized coffee machine and accessory recommendations</li>
+                    <li>Demonstrated comprehensive knowledge of Nespresso product range, enhancing customer satisfaction and driving revenue growth</li>
+                    <li>Maintained optimal inventory levels and managed stock replenishment to ensure product availability</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="company">ETISALAT, Dubai, UAE (Remote)</div>
+                        <div class="job-title">Sales Associate</div>
+                    </div>
+                    <div class="duration">2021 – 2023</div>
+                </div>
+                <ul>
+                    <li>Increased sales revenue by 25% through strategic prospecting and client relationship development</li>
+                    <li>Created and delivered training workshops for team members, improving overall sales performance</li>
+                    <li>Developed and implemented effective sales strategies and tactics to maximize customer acquisition</li>
+                    <li>Managed customer accounts and provided ongoing support to ensure satisfaction and retention</li>
+                </ul>
+            </div>
+
+            <div class="job">
+                <div class="job-header">
+                    <div>
+                        <div class="company">HEKAYET ETR (Luxury Perfume), Dubai, UAE</div>
+                        <div class="job-title">Sales Associate</div>
+                    </div>
+                    <div class="duration">2019 – 2020</div>
+                </div>
+                <ul>
+                    <li>Top achiever exceeding monthly sales targets by 30% through consultative fragrance recommendations</li>
+                    <li>Demonstrated exceptional product knowledge including fragrance ingredients, notes, and history</li>
+                    <li>Achieved high upsell and cross-sell rates by educating customers on premium product offerings</li>
+                    <li>Conducted market research to stay current on industry trends and competitive positioning</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Education & Languages -->
+        <div style="display: flex; gap: 40px;">
+            <div class="section" style="flex: 1;">
+                <div class="section-title">Education</div>
+                <div class="education-item">
+                    <strong>High School Diploma</strong><br>
+                    Ras El Bar Marine High School, Egypt
+                </div>
+            </div>
+
+            <div class="section" style="flex: 1;">
+                <div class="section-title">Languages</div>
+                <div class="languages">
+                    <div><strong>English:</strong> Professional</div>
+                    <div><strong>Arabic:</strong> Native</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Key Achievements -->
+        <div class="section">
+            <div class="section-title">Key Achievements</div>
+            <div class="achievements">
+                <ul>
+                    <li>Consistently recognized as top sales achiever across multiple retail positions</li>
+                    <li>Exceeded sales targets by 20-30% through relationship-based selling approach</li>
+                    <li>Trained and mentored new team members, contributing to improved store performance</li>
+                    <li>Maintained high customer satisfaction ratings through personalized service delivery</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
